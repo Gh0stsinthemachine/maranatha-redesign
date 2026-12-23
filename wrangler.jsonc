@@ -1,0 +1,11 @@
+{
+  // Cloudflare Workers config. Serves this folder as a static site.
+  "name": "maranatharedesign",
+  "compatibility_date": "2026-11-13",
+  "assets": {
+    "directory": "./"
+  },
+  // Keep the workers.dev address on; no per-version preview addresses.
+  "workers_dev": true,
+  "preview_urls": false
+}
