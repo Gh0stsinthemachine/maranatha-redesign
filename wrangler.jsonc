@@ -6,7 +6,7 @@
     "directory": "./"
   },
   // Keep the workers.dev address on; no per-version preview addresses.
-  "workers_dev": true,
+  "workers_dev": false,
   "preview_urls": false,
   // Public address. The workers.dev link keeps working too.
   "routes": [
